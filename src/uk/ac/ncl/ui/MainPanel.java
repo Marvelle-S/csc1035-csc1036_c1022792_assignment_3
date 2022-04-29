@@ -50,9 +50,9 @@ public class MainPanel extends JFrame {
                 JButton button = setUpElementDesign();
                 Cell tempEl = new Cell(cellStatus, button, i, j);
                 if ((i == 3 && j == 4) || (i == 4 && j == 3)) {
-                    tempEl.setValue( CellStatus.LIGHT);
+                    tempEl.setValue(CellStatus.LIGHT);
                 } else if ((i == 4 && j == 4) || (i == 3 && j == 3)) {
-                    tempEl.setValue( CellStatus.DARK);
+                    tempEl.setValue(CellStatus.DARK);
                 }
                 cells[i][j] = tempEl;
                 button.addActionListener(e -> onClick(tempEl));
