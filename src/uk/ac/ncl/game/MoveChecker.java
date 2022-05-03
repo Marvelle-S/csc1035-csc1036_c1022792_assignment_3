@@ -36,10 +36,9 @@ public class MoveChecker {
         ArrayList<Cell> potentialMoves = findPotentialMoves(cellStatus);
         Cell opponentsMove = null;
         for (Cell cell : potentialMoves){
-                opponentsMove = opponentsMove == null
-                        && cell.getMove().getScore() > opponentsMove.getMove().getScore()
-                        ? cell
-                        : opponentsMove;
+                opponentsMove = (opponentsMove == null
+                        || cell.getMove().getScore() > opponentsMove.getMove().getScore() )
+                        ? cell : opponentsMove;
         }
         return opponentsMove;
     }
