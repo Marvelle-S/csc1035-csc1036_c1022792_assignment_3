@@ -92,8 +92,9 @@ public class MainPanel extends JFrame {
             JOptionPane.showMessageDialog(this, moveChecker.getFinalScore());
             System.exit(0);
         }
-        else
+        else {
             moveChecker.colourPieces(grayCells, CellStatus.GRAY);
+        }
     }
 
     /**
