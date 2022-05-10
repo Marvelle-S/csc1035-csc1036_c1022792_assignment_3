@@ -106,8 +106,9 @@ public class MainPanel extends JFrame {
         moveChecker.flipPieces(opponent, OPPONENTS_CELL_STATUS);
         moveChecker.removeMoves(grayCells);
         grayCells = moveChecker.findPotentialMoves(PLAYERS_CELL_STATUS);
-        if (grayCells.size() == 0)
+        if (grayCells.size() == 0) {
             missedMoves += moveChecker.findPotentialMoves(OPPONENTS_CELL_STATUS).size() > 0 ? 1 : 2;
+        }
         CheckNextMove(moveChecker);
     }
 
